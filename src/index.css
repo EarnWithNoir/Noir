@@ -1,0 +1,404 @@
+@import url("https://fonts.googleapis.com/css2?family=Arizonia&family=Commissioner:wght@100..900&family=Macondo&family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Mono&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Degular Demo Family */
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-BlackItalic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-Semibold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-SemiboldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular";
+  src: url("/fonts/DegularDemo-ThinItalic.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+}
+
+/* Degular Display Demo Family */
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-BlackItalic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-Semibold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-SemiboldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Display";
+  src: url("/fonts/DegularDisplayDemo-ThinItalic.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+}
+
+/* Degular Mono Demo Family */
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-BlackItalic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-Semibold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-SemiboldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Mono";
+  src: url("/fonts/DegularMonoDemo-ThinItalic.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+}
+
+/* Degular Text Demo Family */
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-BlackItalic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-Semibold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-SemiboldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Degular Text";
+  src: url("/fonts/DegularTextDemo-ThinItalic.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+}
+
+html,
+body {
+  width: 400px;
+  height: 600px;
+  min-width: 400px;
+  min-height: 600px;
+  max-width: 400px;
+  max-height: 600px;
+  overflow: hidden;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #000000;
+}
+
+body {
+  display: block;
+  font-family: "Degular", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  color: #ffffff;
+}
+
+#__next {
+  width: 400px;
+  height: 600px;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* WebKit browsers */
+::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #3a3a3a, #1f1f1f, #0f0f0f);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #4a4a4a, #2a2a2a, #141414);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2a2a2a transparent;
+}

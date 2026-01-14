@@ -1,0 +1,29 @@
+.toggle-switch {
+  position: relative;
+  background: #d2d5da;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 40px;
+  height: 22px;
+  border: 1px solid #ffffff;
+  border-radius: 100px;
+}
+
+.toggle-switch.active {
+  background: #363636;
+}
+
+.toggle-slider {
+  position: absolute;
+  top: 1.5px;
+  left: 1.5px;
+  width: 18px;
+  height: 18px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+.toggle-switch.active .toggle-slider {
+  transform: translateX(18px);
+}

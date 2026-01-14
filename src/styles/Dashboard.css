@@ -1,0 +1,145 @@
+.dashboard-container {
+  font-family: "Degular", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto;
+  overflow-y: auto;
+  width: 400px;
+  height: 600px;
+  background: #000000;
+  overflow-y: auto;
+  color: #ffffff;
+  background: radial-gradient(61.87% 61.87% at 54.39% 38.13%, #1d1d1d 4.73%, #070707 56.74%);
+}
+.dashboard-container .dashboard-screen {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.dashboard-container .dashboard-screen .line {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(204, 204, 204, 0) 0%, #ffffff 50.96%, rgba(153, 153, 153, 0) 100%);
+  width: 100%;
+}
+.dashboard-container .dashboard-screen .header-section {
+  display: flex;
+  width: 100%;
+  padding: 0 32px;
+  padding-top: 43px;
+  margin-bottom: 25px;
+}
+.dashboard-container .dashboard-screen .rewards-section {
+  padding: 0 41px;
+  width: 100%;
+  margin-bottom: 32px;
+}
+.dashboard-container .dashboard-screen .rewards-section .rewards-card {
+  margin-top: 40px;
+  position: relative;
+  width: 100%;
+  padding-left: 26px;
+  padding-bottom: 20px;
+  padding-top: 25px;
+}
+.dashboard-container .dashboard-screen .rewards-section .rewards-card .wallet-bg {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.dashboard-container .dashboard-screen .rewards-section .rewards-card .edit-icon {
+  position: absolute;
+  right: 8px;
+  top: 0;
+  cursor: pointer;
+}
+.dashboard-container .dashboard-screen .rewards-section .rewards-card .wallet-status {
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+  gap: 10px;
+}
+.dashboard-container .dashboard-screen .rewards-section .rewards-card .wallet-status p {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  font-size: 16px;
+  line-height: 21px;
+  color: #fefefe;
+}
+.dashboard-container .dashboard-screen .rewards-section .rewards-card .wallet-status p span {
+  color: #00ff2f;
+}
+.dashboard-container .dashboard-screen .rewards-section .rewards-card .wallet-status .dot {
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  background: #00ff2f;
+  border: 1px solid #00ff2f;
+  box-shadow: inset 0px 8px 2.1px rgba(0, 0, 0, 0.48);
+}
+.dashboard-container .dashboard-screen .rewards-section .rewards-card .wallet-details {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  z-index: 1;
+  position: relative;
+}
+.dashboard-container .dashboard-screen .rewards-section .rewards-card .wallet-details p {
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 40px;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+.dashboard-container .dashboard-screen .rewards-section .rewards-card .wallet-details img {
+  filter: invert(1);
+  cursor: pointer;
+}
+.dashboard-container .dashboard-screen .categories-section {
+  flex: 1;
+  padding-left: 35px;
+  padding-right: 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 19.3px;
+}
+.dashboard-container .dashboard-screen .categories-section .line {
+  margin-top: 11px;
+}
+.dashboard-container .dashboard-screen .bottom-section {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-left: 43px;
+  padding-right: 35px;
+  padding-bottom: 30px;
+}
+.dashboard-container .dashboard-screen .bottom-section .weekly-reward-container {
+  width: 218px;
+  height: -moz-fit-content;
+  height: fit-content;
+  background: #131313;
+  border: 0.5px solid #848386;
+  border-radius: 25px;
+  box-shadow: 0px 0px 10px 0px rgba(255, 255, 255, 0.2509803922) inset;
+  padding: 10px 16px;
+}
+.dashboard-container .dashboard-screen .bottom-section .weekly-reward-container h3 {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+.dashboard-container .dashboard-screen .bottom-section .weekly-reward-container p {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 27px;
+  color: #ffffff;
+  margin-top: 7px;
+}
+.dashboard-container .dashboard-screen .bottom-section svg.cog {
+  cursor: pointer;
+  width: 34px;
+  height: 29px;
+}/*# sourceMappingURL=Dashboard.css.map */

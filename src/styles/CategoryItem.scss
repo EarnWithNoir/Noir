@@ -1,0 +1,30 @@
+.category-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .category-content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    .category-icon {
+      width: 48px;
+      height: 48px;
+      background: #262626;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .category-name {
+      font-weight: 500;
+      font-size: 15px;
+      line-height: 26px;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+  }
+}

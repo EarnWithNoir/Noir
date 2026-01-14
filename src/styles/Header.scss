@@ -1,0 +1,38 @@
+.header {
+  flex: 1;
+  background: #010101;
+  border: 1px solid #1a1a1a;
+  box-shadow: inset 0px 0px 10px 2px rgba(255, 255, 255, 0.09);
+  border-radius: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 20px;
+
+  img {
+    height: 27px;
+    width: 64px;
+  }
+
+  .status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    .dot {
+      width: 14px;
+      height: 14px;
+      background: #00ff2f;
+      border: 1px solid #00ff2f;
+      box-shadow: inset 0px 8px 2.1px rgba(0, 0, 0, 0.48);
+      border-radius: 50%;
+    }
+
+    p {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 34px;
+      letter-spacing: -0.02em;
+    }
+  }
+}

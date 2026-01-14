@@ -1,0 +1,185 @@
+.onboarding-container {
+  width: 400px;
+  height: 600px;
+  background: #070707;
+  color: #ffffff;
+  overflow: hidden;
+
+  .onboarding-screen {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+    .onboarding-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+
+      .logo-img {
+        margin-bottom: 37px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .tagline {
+        text-align: center;
+        position: relative;
+        z-index: 2;
+
+        p {
+          font-weight: 600;
+          font-size: 24px;
+          line-height: 27px;
+          text-align: center;
+          letter-spacing: -0.02em;
+          color: #ffffff;
+        }
+      }
+
+      .subtitle {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 38px;
+        text-align: center;
+        letter-spacing: -0.02em;
+        color: #ffffff;
+        margin-bottom: 36px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .input-section {
+        width: 100%;
+        max-width: 312px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        z-index: 2;
+
+        .input-label {
+          font-weight: 600;
+          font-size: 20px;
+          line-height: 27px;
+          text-align: center;
+          color: #ffffff;
+          text-align: center;
+          margin-bottom: 5px;
+        }
+
+        .input-wrapper {
+          position: relative;
+          margin-bottom: 54px;
+          display: flex;
+          align-items: center;
+          padding: 16px;
+          gap: 12px;
+          width: 100%;
+          height: 56px;
+          background: rgba(255, 255, 255, 0.13);
+          border: 0.5px solid #ffffff;
+          box-shadow: inset 0px 4px 5.3px rgba(255, 255, 255, 0.25);
+          border-radius: 20px;
+          backdrop-filter: blur(14px) saturate(120%);
+          -webkit-backdrop-filter: blur(14px) saturate(120%);
+
+          .input-icon {
+            width: 20px;
+            height: 20px;
+            color: #737373;
+          }
+
+          .wallet-input {
+            flex: 1;
+            font-family: "Monaco", "Courier New", monospace;
+            outline: none;
+            transition: border-color 0.2s;
+            border: none;
+            background: transparent;
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 24px;
+            color: #fff4f4;
+
+            &::placeholder {
+              color: #fff4f4;
+            }
+
+            &:disabled {
+              opacity: 0.6;
+            }
+          }
+        }
+
+        .continue-btn {
+          background: white;
+          color: black;
+          border: none;
+          cursor: pointer;
+          transition: background 0.2s;
+          gap: 10px;
+          border-radius: 40px;
+          font-family: "Poppins", sans-serif;
+          font-weight: 600;
+          line-height: 32px;
+          text-align: center;
+          padding: 10px 0px;
+          gap: 10px;
+          width: 266px;
+          height: 50px;
+          font-size: 20px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex: none;
+          order: 0;
+          flex-grow: 0;
+
+          .spinner {
+            animation: spin 1s linear infinite;
+          }
+
+          @keyframes spin {
+            from {
+              transform: rotate(0deg);
+            }
+            to {
+              transform: rotate(360deg);
+            }
+          }
+
+          &:hover:not(:disabled) {
+            background: #e5e5e5;
+          }
+
+          &:disabled {
+            background: #4d4d4d;
+            color: #fff;
+            cursor: not-allowed;
+          }
+        }
+      }
+
+      .bottom-imgs {
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 100%;
+        overflow: hidden;
+        z-index: 1;
+
+        img {
+          width: 100%;
+          object-fit: cover;
+          filter: grayscale(100%);
+        }
+      }
+    }
+  }
+}
