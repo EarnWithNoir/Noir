@@ -10,6 +10,10 @@ lerna-debug.log*
 node_modules
 /dist
 /dist.zip
+server/data/
+*.db
+*.db-shm
+*.db-wal
 dist-ssr
 *.local
 
